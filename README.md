@@ -1,6 +1,6 @@
 # Predicting Truck Component Failure
 
-**Live dashboard:** (paste your Streamlit link here)
+**Live dashboard:** https://truck-failure-prediction-jg3vrr7uadzcc38eiwb5kf.streamlit.app/
 
 ## Problem
 Sudden part failures stop trucks. Replacing parts too early wastes money.
